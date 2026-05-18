@@ -1,14 +1,26 @@
 {
-    "name": "usamamuneerchaudhary/filament-command-palette",
+    "name": "osamaelnagar/filament-command-palette",
     "description": "A Spotlight/CMD+K style command palette for quick navigation and actions across Filament panels.",
-    "keywords": ["usamamuneerchaudhary", "laravel", "filament", "command-palette", "php", "filamentphp"],
+    "keywords": [
+        "osamaelnagar",
+        "laravel",
+        "filament",
+        "command-palette",
+        "php",
+        "filamentphp"
+    ],
     "license": "MIT",
     "type": "library",
     "authors": [
         {
             "name": "Usama Muneer",
             "email": "hello@usamamuneer.me",
-            "role": "Developer"
+            "role": "Original Developer"
+        },
+        {
+            "name": "Osama Elnagar",
+            "email": "osamaelngar98@gmail.com",
+            "role": "Maintainer"
         }
     ],
     "autoload": {
